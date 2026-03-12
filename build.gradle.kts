@@ -1,25 +1,7 @@
-buildscript {
-    repositories {
-        google()
-        jcenter()
-        mavenCentral()
-    }
-    dependencies {
-        classpath("com.android.tools.build:gradle:4.0.1")
-        classpath(kotlin("gradle-plugin", version = "1.3.61"))
-        classpath("androidx.navigation:navigation-safe-args-gradle-plugin:2.1.0")
-    }
-}
-
-allprojects {
-    repositories {
-        google()
-        jcenter()
-    }
-}
-
-tasks {
-    val clean by registering(Delete::class) {
-        delete(rootProject.buildDir)
-    }
+plugins {
+    id("com.android.application") version "8.13.2" apply false
+    id("org.jetbrains.kotlin.android") version "2.0.21" apply false
+    id("com.google.devtools.ksp") version "2.0.21-1.0.28" apply false
+    id("androidx.navigation.safeargs.kotlin") version "2.8.5" apply false
+    id("org.jlleitschuh.gradle.ktlint") version "12.1.0" apply false
 }

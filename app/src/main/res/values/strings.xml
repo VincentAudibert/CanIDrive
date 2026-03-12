@@ -20,6 +20,13 @@
     <string name="female">FEMALE</string>
     <string name="other">OTHER</string>
     <string name="about_you">About you</string>
+
+    <string name="preferences_display_category">Display</string>
+    <string name="theme_preference_title">Theme</string>
+    <string name="theme_preference_dialog_title">Choose Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System Default</string>
     <string name="can_i_drive_question">Can I Drive ?</string>
     <string name="version" translatable="false">version</string>
     <string name="select_a_drink">Select a drink</string>
@@ -68,4 +75,21 @@
     <string name="preset_soft_cider">Soft cider</string>
     <string name="preset_martini">Martini</string>
     <string name="preset_whisky">Whisky</string>
+
+    <string name="disclaimer_title">Important Disclaimer</string>
+    <string name="disclaimer_message">This app provides an ESTIMATE of blood alcohol content (BAC) based on general formulas. It is NOT a substitute for a certified breathalyzer and should NEVER be used as a legal reference for driving.\n\nActual BAC varies based on many factors not accounted for by this app (medication, food intake, health conditions, etc.).\n\nWhen in doubt, DO NOT DRIVE.\n\nBy using this app, you acknowledge that the developers accept no liability for any consequences resulting from its use.</string>
+    <string name="disclaimer_accept">I understand</string>
+    <string name="disclaimer_pref_key" translatable="false">DISCLAIMER_ACCEPTED</string>
+
+    <string name="content_desc_drink_icon">Drink icon</string>
+    <string name="content_desc_delete_drink">Delete drink</string>
+    <string name="content_desc_add_drink">Add a drink</string>
+    <string name="content_desc_profile">Profile settings</string>
+    <string name="content_desc_validate">Validate</string>
+    <string name="safe_to_drive">Safe to drive</string>
+    <string name="do_not_drive">DO NOT DRIVE</string>
+    <string name="bac_unit_gl" translatable="false">g/L</string>
+    <string name="delay_12h" translatable="false">12h</string>
+    <string name="delay_18h" translatable="false">18h</string>
+    <string name="delay_24h" translatable="false">24h</string>
 </resources>

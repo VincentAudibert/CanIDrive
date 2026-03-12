@@ -10,6 +10,13 @@
     <string name="female">FEMME</string>
     <string name="other">AUTRE</string>
     <string name="about_you">À propos de vous</string>
+
+    <string name="preferences_display_category">Apparence</string>
+    <string name="theme_preference_title">Thème</string>
+    <string name="theme_preference_dialog_title">Choisir le thème</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="theme_system">Selon le système</string>
     <string name="select_a_drink">Choisir une boisson</string>
     <string name="now">maintenant</string>
     <string name="can_i_drive_question">Puis-je conduire ?</string>
@@ -45,4 +52,31 @@
     <string name="preset_soft_cider">Cidre doux</string>
     <string name="preset_martini">Martini</string>
     <string name="preset_whisky">Whisky</string>
+
+    <string name="disclaimer_title">Avertissement important</string>
+    <string name="disclaimer_message">Cette application fournit une ESTIMATION du taux d\'alcoolémie basée sur des formules générales. Elle ne remplace PAS un éthylotest certifié et ne doit JAMAIS être utilisée comme référence légale pour la conduite.\n\nLe taux réel varie en fonction de nombreux facteurs non pris en compte par cette application (médicaments, alimentation, état de santé, etc.).\n\nEn cas de doute, NE CONDUISEZ PAS.\n\nEn utilisant cette application, vous reconnaissez que les développeurs déclinent toute responsabilité quant aux conséquences de son utilisation.</string>
+    <string name="disclaimer_accept">J\'ai compris</string>
+
+    <string name="content_desc_drink_icon">Icône de boisson</string>
+    <string name="content_desc_delete_drink">Supprimer la boisson</string>
+    <string name="content_desc_add_drink">Ajouter une boisson</string>
+    <string name="content_desc_profile">Paramètres du profil</string>
+    <string name="content_desc_validate">Valider</string>
+    <string name="bac_unit_gl">g/L</string>
+    <string name="snackbar_drink_deleted">Boisson supprimée</string>
+    <string name="snackbar_undo">ANNULER</string>
+
+    <string name="delay_20min">20 min</string>
+    <string name="delay_40min">40 min</string>
+    <string name="delay_1h">1 h</string>
+    <string name="delay_1h30">1h30</string>
+    <string name="delay_2h">2 h</string>
+    <string name="delay_3h">3 h</string>
+    <string name="delay_5h">5 h</string>
+    <string name="delay_8h">8 h</string>
+    <string name="delay_12h">12 h</string>
+    <string name="delay_18h">18 h</string>
+    <string name="delay_24h">24 h</string>
+    <string name="safe_to_drive">Apte à conduire</string>
+    <string name="do_not_drive">NE CONDUISEZ PAS</string>
 </resources>
